@@ -53,8 +53,8 @@
      <td>Second Signup Page</td>
   </tr>
   <tr>
-    <td>![signup-pt1](https://user-images.githubusercontent.com/47682357/226479409-488de8e2-f339-4ab9-902e-3e5ae1e361b3.png)</td>
-    <td>![signup-pt2](https://user-images.githubusercontent.com/47682357/226479433-dc678a2f-08ad-4281-b539-ce76f02ca97b.png)</td>
+    <td><img src="![signup-pt1](https://user-images.githubusercontent.com/47682357/226479409-488de8e2-f339-4ab9-902e-3e5ae1e361b3.png)"></td>
+    <td><img src="![signup-pt2](https://user-images.githubusercontent.com/47682357/226479433-dc678a2f-08ad-4281-b539-ce76f02ca97b.png)"></td>
   </tr>
 </table>
 
