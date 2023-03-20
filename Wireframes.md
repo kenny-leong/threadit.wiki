@@ -56,7 +56,7 @@ Signup Page-1            |  Signup Page-2
 
 
 ## Home Feed/Landing Page
-![landing-page](https://user-images.githubusercontent.com/47682357/226479519-e92d5fb3-138d-4a02-95cf-05d5301735e7.png)
+![landing-page](https://user-images.githubusercontent.com/47682357/226484290-9257a83f-34f1-4e16-87a3-cd17c6a889e4.png)
 
 
 ## View Subreddit and Create Post
