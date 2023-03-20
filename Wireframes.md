@@ -51,7 +51,7 @@ Signup Page-1            |  Signup Page-2
 :-------------------------:|:-------------------------:
 ![signup-pt1](https://user-images.githubusercontent.com/47682357/226481207-7cb00374-c23e-4873-9e18-5cb0cbe684ba.png)  |  ![signup-pt2](https://user-images.githubusercontent.com/47682357/226481213-4ef7a409-7537-448a-aebd-b4affb7ef96f.png)
 
-## Login Page
+## Login Popup Modal
 ![login-popup-modal](https://user-images.githubusercontent.com/47682357/226479503-8f61f70b-1aed-47b9-ac7f-1a4b31f7f9f6.png)
 
 
