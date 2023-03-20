@@ -43,5 +43,33 @@
 * Logo Font Size: 24px
 * Navigation Links Font Size: 18px
 
+## Signup Page
+![signup-pt1](https://user-images.githubusercontent.com/47682357/226479409-488de8e2-f339-4ab9-902e-3e5ae1e361b3.png)
+![signup-pt2](https://user-images.githubusercontent.com/47682357/226479433-dc678a2f-08ad-4281-b539-ce76f02ca97b.png)
+
+## Login Page
+![login-popup-modal](https://user-images.githubusercontent.com/47682357/226479503-8f61f70b-1aed-47b9-ac7f-1a4b31f7f9f6.png)
+
+
+## Home Feed/Landing Page
+![landing-page](https://user-images.githubusercontent.com/47682357/226479519-e92d5fb3-138d-4a02-95cf-05d5301735e7.png)
+
+
+## View Subreddit and Create Post
+![subreddit-wireframe](https://user-images.githubusercontent.com/47682357/226479674-8396a302-5bb5-4277-9a68-934cd70df58e.png)
+
+
+
+## View Post & Create Comment
+![post-wireframe](https://user-images.githubusercontent.com/47682357/226479598-941d5d97-8c78-4f76-a4d0-e2f170fab585.png)
+
+
+
+
+
+
+
+
+
 
 
