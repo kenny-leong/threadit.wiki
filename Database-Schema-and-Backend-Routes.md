@@ -3,7 +3,8 @@
 # Database Schema and Backend Routes
 
 ## Database Schema
-![threadit-schema](https://user-images.githubusercontent.com/47682357/226474102-48b7fe0e-d557-48b6-8670-bf5e19f2296f.png)
+![threadit-schema](https://user-images.githubusercontent.com/47682357/226485248-0294de75-5d72-4a80-8ac1-e130bf223a91.png)
+
 
 ### Schema Explanation:
 This schema makes sense because it follows a relational database structure that provides a clear and organized way to store and manage data for a Reddit clone.
