@@ -44,8 +44,7 @@
 * Navigation Links Font Size: 18px
 
 ## Signup Page
-![signup-pt1](https://user-images.githubusercontent.com/47682357/226479409-488de8e2-f339-4ab9-902e-3e5ae1e361b3.png)
-![signup-pt2](https://user-images.githubusercontent.com/47682357/226479433-dc678a2f-08ad-4281-b539-ce76f02ca97b.png)
+![signup-pt1](https://user-images.githubusercontent.com/47682357/226479409-488de8e2-f339-4ab9-902e-3e5ae1e361b3.png) ![signup-pt2](https://user-images.githubusercontent.com/47682357/226479433-dc678a2f-08ad-4281-b539-ce76f02ca97b.png)
 
 ## Login Page
 ![login-popup-modal](https://user-images.githubusercontent.com/47682357/226479503-8f61f70b-1aed-47b9-ac7f-1a4b31f7f9f6.png)
