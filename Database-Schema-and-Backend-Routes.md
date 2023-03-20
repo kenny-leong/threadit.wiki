@@ -5,6 +5,24 @@
 ## Database Schema
 ![threadit-schema](https://user-images.githubusercontent.com/47682357/226474102-48b7fe0e-d557-48b6-8670-bf5e19f2296f.png)
 
+### Schema Explanation:
+This schema makes sense because it follows a relational database structure that provides a clear and organized way to store and manage data for a Reddit clone.
+
+* The Users table stores information about each user including their username, email, and password, and uses a unique id as a primary key.
+
+* The Subreddits table stores information about each subreddit including its name, description, creation timestamp, and creator's id. The creator_id field is a foreign key that references the id field in the Users table, allowing us to easily link subreddits to their creators.
+
+* The Posts table stores information about each post including its title, content, creation timestamp, author's id, and subreddit's id. The author_id and subreddit_id fields are foreign keys that reference the id fields in the Users and Subreddits tables, respectively. The upvotes and downvotes fields store the number of upvotes and downvotes for each post.
+
+* The Comments table stores information about each comment including its content, creation timestamp, author's id, and post's id. The author_id and post_id fields are foreign keys that reference the id fields in the Users and Posts tables, respectively. The upvotes and downvotes fields store the number of upvotes and downvotes for each comment.
+
+* The Votes table stores information about each vote including its type, creation timestamp, user's id, and either the post's id or comment's id that the vote is associated with. The user_id field is a foreign key that references the id field in the Users table, while the post_id and comment_id fields are foreign keys that reference the id fields in the Posts and Comments tables, respectively. This table allows us to track and manage votes made by users on both posts and comments.
+
+* Overall, this schema provides a logical and efficient way to store and manage data for a Reddit clone, allowing us to easily link users, subreddits, posts, comments, and votes together while maintaining data integrity and ensuring efficient querying.
+
+
+
+
 
 ## Backend Routes
 
