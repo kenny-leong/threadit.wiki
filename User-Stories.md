@@ -64,10 +64,11 @@ As a logged-in user, I want to be able to edit my subreddits by clicking an "Edi
 * Upon submitting the edited subreddit, the updated subreddit should be added to the site for others to view.
 
 ### Delete Subreddit
-As a logged-in user, I want to be able to delete my subreddits by clicking a "Delete" button associated with the subreddit anywhere that subreddit appears.
+As a logged-in user, I want to be able to delete my subreddits by clicking a "Delete" button associated with the subreddit anywhere that subreddit appears. By clicking the delete button, it also deletes all posts and comments associated with the deleted subreddit.
 
 **Acceptance Criteria**
 * A "Delete" button associated with each subreddit that the user has created.
+* By clicking the delete button, it also deletes all posts and comments associated with the deleted subreddit.
 
 ## Posts
 ### Create Post
@@ -97,7 +98,10 @@ As a logged-in user, I want to be able to edit my posts by clicking an "Edit" bu
 * Upon submitting the edited post, the updated post should be added to the subreddit for others to view.
 
 ### Delete Post
-As a logged-in user, I want to be able to delete my posts by clicking a "Delete" button associated
+As a logged-in user, I want to be able to delete my posts by clicking a "Delete" button associated with the post as long as the post belongs to me. It will also delete any comments associated with that post.
 
+**Acceptance Criteria**
+* A "Delete" button associated with each post that the user has posted.
+* * By clicking the delete button, it also deletes the comments associated with the deleted post.
 
 
