@@ -31,6 +31,44 @@ As a logged-in user, I want to log out via an easy-to-find log-out button on the
 * An easy-to-find log-out button on the navigation bar.
 * Clicking on the log-out button should log the user out and redirect them to the homepage.
 
+## Subreddits
+
+### Create Subreddit
+As a logged-in user, I want to be able to create a new subreddit.
+
+**Acceptance Criteria**
+* A clearly laid out "New Subreddit" page with fields for the subreddit name and description.
+* Upon submitting the new subreddit, the subreddit should be added to the site for others to view.
+
+### View Subreddits
+As a logged-in or logged-out user, I want to be able to view a selection of the most popular subreddits on the site.
+
+**Acceptance Criteria**
+* A page displaying the ten most popular subreddits on the site.
+* Each subreddit should display the name, description, and the number of posts and users subscribed to the subreddit.
+
+### View Subreddit
+As a logged-in or logged-out user, I want to be able to view a specific subreddit and its associated posts.
+
+**Acceptance Criteria**
+* A page displaying a specific subreddit and its associated posts.
+* Each post should display the username, post title, post content, and a timestamp.
+* The number of upvotes/downvotes should be displayed for each post.
+
+### Update Subreddit
+As a logged-in user, I want to be able to edit my subreddits by clicking an "Edit" button associated with the subreddit anywhere that subreddit appears.
+
+**Acceptance Criteria**
+* An "Edit" button associated with each subreddit that the user has created.
+* Upon clicking the "Edit" button, the user should be taken to a page where they can make permanent changes to the subreddit.
+* Upon submitting the edited subreddit, the updated subreddit should be added to the site for others to view.
+
+### Delete Subreddit
+As a logged-in user, I want to be able to delete my subreddits by clicking a "Delete" button associated with the subreddit anywhere that subreddit appears.
+
+**Acceptance Criteria**
+* A "Delete" button associated with each subreddit that the user has created.
+
 ## Posts
 ### Create Post
 As a logged-in user, I want to be able to create a new post on the subreddit.
