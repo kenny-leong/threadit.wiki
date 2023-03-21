@@ -9,8 +9,10 @@
 * Logged in users are directed to their home feed where posts made by other users are shown.
 * Logged out users are directed to a splash page asking them to log in or sign up.
 
-### 2. Hosting and Deployment
-* The app is hosted on Render.
+### 2. Subreddits
+* Users can create new subreddits.
+* Users can subscribe and unsubscribe to/from subreddits.
+* All users can view posts belonging to a specific subreddit.
 
 ### 3. Posts
 * Logged in users can submit links/posts.
@@ -22,16 +24,13 @@
 * Logged in users can edit and delete their own comments.
 * All users can view the comments on a post.
 
-### 5. Subreddits
-* Users can create new subreddits.
-* Users can subscribe and unsubscribe to/from subreddits.
-* All users can view posts belonging to a specific subreddit.
-
-### 6. Votes
+### 5. Votes
 * Logged in users can upvote or downvote posts and comments.
 * The total score of a post or comment reflects the net sum of its upvotes and downvotes.
 * Users can view posts and comments sorted by score, recency, and other criteria.
 
+### 6. Hosting and Deployment
+* The app is hosted on Render.
 
 ## Future Features
 
