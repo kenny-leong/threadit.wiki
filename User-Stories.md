@@ -102,6 +102,6 @@ As a logged-in user, I want to be able to delete my posts by clicking a "Delete"
 
 **Acceptance Criteria**
 * A "Delete" button associated with each post that the user has posted.
-* * By clicking the delete button, it also deletes the comments associated with the deleted post.
+* By clicking the delete button, it also deletes the comments associated with the deleted post.
 
 
